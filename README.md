@@ -7,7 +7,7 @@ We introduce **ResidualGate**, a selective decision framework that combines capa
 ```
 @inproceedings{tran2026residualgate,
   title     = {ResidualGate: Trustworthy Selective Decision Making for Multimodal and Tool-Augmented AI Agents},
-  author    = {Tran, Gia-Nghi and Tran, Mai-Khiem and Tran, Minh-Triet},
+  author    = {Gia-Nghi Tran, Mai-Khiem Tran and Minh-Triet Tran},
   booktitle = {Proceedings of the 15th International Symposium on Information and Communication Technology (SOICT 2026)},
   year      = {2026},
   publisher = {Springer},
