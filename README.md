@@ -2,6 +2,16 @@
 
 We introduce **ResidualGate**, a selective decision framework that combines capability-based policy enforcement with a lightweight language model while preserving a strict human-review safety floor.
 
+## Citation
+@inproceedings{tran2026residualgate,
+  title     = {ResidualGate: Trustworthy Selective Decision Making for Multimodal and Tool-Augmented AI Agents},
+  author    = {Tran, Gia-Nghi and Tran, Mai-Khiem and Tran, Minh-Triet},
+  booktitle = {Proceedings of the 15th International Symposium on Information and Communication Technology (SOICT 2026)},
+  year      = {2026},
+  publisher = {Springer},
+  note      = {Accepted for Oral Presentation, Publication pending}
+}
+
 ## Layout
 
 ```
