@@ -2,6 +2,8 @@
 
 We introduce **ResidualGate**, a selective decision framework that combines capability-based policy enforcement with a lightweight language model while preserving a strict human-review safety floor.
 
+<img width="862" height="699" alt="image" src="https://github.com/user-attachments/assets/0484556a-97cb-4549-968d-e5e27e829d36" />
+
 ## Citation
 
 ```
